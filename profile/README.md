@@ -5,6 +5,8 @@
 FERAL (Field Expedient Reconnaissance and Analysis Laboratory) is a modular, offline-first field computing platform. Computer Lego. Bring your own bullshit.
  
 No online accounts. No required cloud. Your data stays on your devices unless you set it up to go somewhere else.
+
+Blåhaj not included. 🦈
  
 ## The parts
  
