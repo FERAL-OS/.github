@@ -2,7 +2,7 @@
  
 **Hostile to surveillance. Friendly to cats.**
  
-FERAL (Field Expedient Reconnaissance and Analysis Laboratory) is a modular, offline-first field computing platform. Computer Lego. Bring your own bullshit.
+FERAL (Field Expedient Reconnaissance and Analysis Laboratory) is a modular, offline-first field computing platform.
  
 No online accounts. No required cloud. Your data stays on your devices unless you set it up to go somewhere else.
 
