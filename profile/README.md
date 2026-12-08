@@ -1,12 +1,32 @@
-## Hi there 👋
-
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+# feral 🐾
+ 
+**Hostile to surveillance. Friendly to cats.**
+ 
+FERAL (Field Expedient Reconnaissance and Analysis Laboratory) is a modular, offline-first field computing platform. Computer Lego. Bring your own bullshit.
+ 
+No online accounts. No required cloud. Your data stays on your devices unless you set it up to go somewhere else.
+ 
+## The parts
+ 
+| Name | What it is |
+| --- | --- |
+| **PAW** | The terminal you carry (Peripheral Access Workstation) |
+| **Whisker** | Field compute, mesh hub and sensor platform (Wireless Hub for Integrating Sensors, Kit and External Radios) |
+| **STALK** | Home compute and database (Stationary Thing Analysing Learned Kaboodle, *provisional and very subject to change*) |
+ 
+## Status
+ 
+Early and in progress. The first release, **Ferax** (0.1.1.x), is not out yet. The first target is the ClockworkPi uConsole with the A-06 core.
+ 
+## Repositories
+ 
+- [FERAL](https://github.com/FERAL-OS/FERAL): the main project
+- [uconsole-a06-cwu50-driver](https://github.com/FERAL-OS/uconsole-a06-cwu50-driver): display driver for the newer uConsole A06 panel
+ 
+## Licensing
+ 
+Licences vary between components, so check each repository.
+ 
+## AI use
+ 
+feral is made with AI assistance for prototyping, UI design, debugging and sanity checking.
