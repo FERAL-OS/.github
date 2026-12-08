@@ -22,7 +22,7 @@ Early and in progress. The first release, **Ferax** (0.1.1.x), is not out yet. T
 
 ## Repositories
 
-- [FERAL](https://github.com/FERAL-OS/FERAL): the main project
+- [FERAL](https://github.com/FERAL-OS/FERAL-OS): the main project
 - [uconsole-a06-cwu50-driver](https://github.com/FERAL-OS/uconsole-a06-cwu50-driver): display driver for the newer uConsole A06 panel
 
 ## Licensing
